@@ -9541,3 +9541,145 @@
 69;225/75R16C;Cargo Marathon 3 118R E CC72;2026-12-24 14:56;PneuStore;mesmo produto;fora_do_site;;nao;;;;;;;
 70;225/75R16C;Goodyear Cargo Marathon 2 118/116R;2026-12-24 14:56;PneuStore;mesmo produto;sim;1131.0;nao;;;;;;;
 71;235/65R16C;Cargo Marathon 2 121/119R E;2026-12-24 14:56;PneuStore;mesmo produto;fora_do_site;;sim;;1193.07;1049.9;1150.59;12.0;95.88;0.12000134107805904
+1;215/75R17.5;AGS 126/124L F;2026-12-25 15:17;Achei Pneus;não vende;fora_do_site;;nao_vende;;;;;;;
+2;215/75R17.5;Regional RHS 126/124L F;2026-12-25 15:17;Achei Pneus;não vende;fora_do_site;;nao_vende;;;;;;;
+3;235/75R17.5;Regional RHS 132/130L H;2026-12-25 15:17;Achei Pneus;não vende;fora_do_site;;nao_vende;;;;;;;
+4;275/80R22.5;149/146L STM AGS;2026-12-25 15:17;Achei Pneus;não vende;fora_do_site;;nao_vende;;;;;;;
+5;275/80R22.5;Kmax S GEN-2 149/146L H DC71;2026-12-25 15:17;Achei Pneus;não vende;fora_do_site;;nao_vende;;;;;;;
+6;9.00-20;14L TT Papa-Légua G8;2026-12-25 15:17;Achei Pneus;não vende;fora_do_site;;nao_vende;;;;;;;
+7;165/70R13;Edge Touring 2 83T XL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;306.81;nao;;;;;;;
+8;165/70R14;Assurance Maxlife 85T XL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;463.05;sim;8.0;464.76;408.99;464.76;12.0;38.73;0.11999741802220498
+9;175/65R14;Goodyear Assurance Maxlife 86H XL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;353.31;sim;8.0;385.22;338.99;385.22;12.0;32.1;0.12000934530917406
+10;175/65R14;Kelly Edge Touring 2 86H XL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;306.81;sim;8.0;345.44;303.99;345.44;12.0;28.79;0.11999189439555347
+11;175/65R15;Edge Sport 2 84T SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;435.15;sim;;476.13;;476.13;12.0;39.68;
+12;175/70R13;Goodyear Assurance Maxlife 82T;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;353.31;sim;;387.49;340.99;387.49;12.0;32.29;0.12000309685411237
+13;175/70R13;Kelly Edge Touring 2 82T;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;297.51;sim;;328.4;288.99;328.4;12.0;27.37;0.12000609013398289
+14;175/70R14;Assurance Maxlife 88T XL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;406.32;sim;;442.03;;442.03;12.0;36.84;
+15;175/70R14;EfficientGrip Performance 88T XL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;492.21;sim;;532.94;;532.94;12.0;44.41;
+16;175/70R14;Kelly Edge Touring 2 88T XL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;368.19;sim;8.0;421.58;370.99;421.58;12.0;35.13;0.12000094881161338
+17;185/55R16;Eagle Sport 2 83V SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;618.36;nao;;;;;;;
+18;185/55R16;EfficientGrip Performance 83V;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;680.67;sim;8.0;736.35;647.99;736.35;12.0;61.36;0.11999728390031916
+19;185/60R15;Eagle Sport 2 88H XL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;479.79;nao;;;;;;;
+20;185/60R15;EfficientGrip Performance 88H XL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;529.08;sim;;554.53;487.99;554.53;12.0;46.21;0.11999350801579711
+21;185/60R15;Kelly Edge Sport 2 88H XL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;423.06;sim;8.0;463.63;;463.63;12.0;38.64;
+22;185/65R14;Assurance Maxlife 86H SL;2026-12-25 15:17;Achei Pneus;mesmo produto;fora_do_site;;sim;8.0;521.58;458.99;521.58;12.0;43.47;0.12000076690057138
+23;185/65R14;Edge Touring 2 86H SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;427.71;nao;;;;;;;
+24;185/65R15;Eagle Sport 2 88H SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;483.51;sim;8.0;531.81;467.99;531.81;12.0;44.32;0.12000526503826547
+25;185/65R15;Eagle Touring 88H SL DS BC70;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;0.0;sim;8.0;577.26;;577.26;12.0;48.1;
+26;185/65R15;Kelly Edge Sport 2 88H;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;433.29;sim;8.0;476.13;418.99;476.13;12.0;39.68;0.12000924117362899
+27;185/70R14;Assurance Maxlife 88H SL;2026-12-25 15:17;Achei Pneus;mesmo produto;fora_do_site;;sim;8.0;510.22;448.99;510.22;12.0;42.52;0.1200070557798597
+28;185/70R14;Edge Touring 2 88H SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;423.99;sim;8.0;453.4;398.99;453.4;12.0;37.78;0.12000441111601223
+29;195/55R15;Eagle Sport 2 85H SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;474.21;nao;;;;;;;
+30;195/55R15;Edge Sport 2 85H SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;433.29;sim;8.0;487.49;428.99;487.49;12.0;40.62;0.12000246158895567
+31;195/55R15;EfficientGrip Performance 85H SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;549.54;nao;;;;;;;
+32;195/55R16;Eagle Sport 2 91V XL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;627.66;nao;;;;;;;
+33;195/55R16;Goodyear EfficientGrip Performance 91V XL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;557.91;sim;8.0;610.22;536.99;610.22;12.0;50.85;0.12000589951165153
+34;195/60R15;Kelly Edge Sport 2 88V SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;483.51;sim;;555.67;488.99;555.67;12.0;46.31;0.11999928014828942
+35;195/60R16;Eagle Touring 89H FCA;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;704.85;sim;8.0;748.85;658.99;748.85;12.0;62.4;0.1199973292381652
+36;195/65R15;Eagle Sport 2 91V SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;502.11;nao;;;;;;;
+37;195/65R15;EfficientGrip Performance 91H SL FP;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;548.61;sim;8.0;589.76;518.99;589.76;12.0;49.15;0.11999796527400974
+38;195/65R15;Kelly Edge Sport 2 91V;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;463.05;nao;;;;;;;
+39;205/45R18;Eagle Touring 86V SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;645.33;sim;;680.67;598.99;680.67;12.0;56.72;0.11999941234372014
+40;205/50R17;Eagle Touring 89V SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;776.46;sim;8.0;861.35;757.99;861.35;12.0;71.78;0.11999767806350503
+41;205/55R16;Eagle Sport 2 91V SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;446.31;nao;;;;;;;
+42;205/55R16;Kelly Edge Sport 2 91V;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;427.71;sim;8.0;454.43;399.9;454.43;12.0;37.87;0.11999647910569289
+43;205/60R15;EfficientGrip Performance 91H;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;557.91;sim;8.0;610.22;536.99;610.22;12.0;50.85;0.12000589951165153
+44;215/45R18;Eagle F1 Asymmetric 6 93V XL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;806.22;nao;;;;;;;
+45;215/50R17;Eagle Sport 2 91V SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;589.53;sim;8.0;622.72;;622.72;12.0;51.89;
+46;215/50R17;EfficientGrip Performance 91V HO;2026-12-25 15:17;Achei Pneus;mesmo produto;fora_do_site;;sim;8.0;690.9;607.99;690.9;12.0;57.57;0.1200028947749312
+47;225/45R17;Eagle Sport 2 94W XL;2026-12-25 15:17;Achei Pneus;mesmo produto;fora_do_site;;sim;8.0;586.35;515.99;586.35;12.0;48.86;0.11999658906796284
+48;225/45R17;EfficientGrip Performance 94W XL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;623.01;sim;;656.81;577.99;656.81;12.0;54.73;0.1200042630288819
+49;225/45R17;Kelly Edge Sport 2 91W;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;492.81;sim;8.0;555.67;488.99;555.67;12.0;46.31;0.11999928014828942
+50;225/50R17;Eagle Sport 2 94V SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;617.43;sim;;656.81;577.99;656.81;12.0;54.73;0.1200042630288819
+51;205/55R17;Wrangler Territory HT 91V SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;711.36;nao;;;;;;;
+52;205/60R16;Wrangler Territory HT 92H SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;637.89;sim;;657.94;;657.94;12.0;54.83;
+53;205/65R16;Goodyear EfficientGrip SUV 95H;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;619.29;sim;8.0;702.26;617.99;702.26;12.0;58.52;0.1199982912311679
+54;215/55R17;Goodyear EfficientGrip SUV 94V;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;702.99;sim;8.0;736.35;647.99;736.35;12.0;61.36;0.11999728390031916
+55;215/55R18;Wrangler Territory VW 95V SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;860.16;nao;;;;;;;
+56;215/60R17;EfficientGrip SUV 96H SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;785.76;sim;;843.17;741.99;843.17;12.0;70.26;0.11999952559981963
+57;215/65R16;Wrangler Fortitude HT 102H XL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;708.57;sim;8.0;760.22;668.99;760.22;12.0;63.35;0.12000473547131096
+58;225/55R18;EfficientGrip SUV 98V SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;841.56;sim;8.0;906.81;797.99;906.81;12.0;75.57;0.12000308774715751
+59;225/55R18;Wrangler Fortitude HT 98V SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;764.37;nao;;;;;;;
+60;225/60R18;Wrangler Fortitude HT 104H XL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;972.69;sim;8.0;1049.99;923.99;1049.99;12.0;87.5;0.12000114286802732
+61;235/45R19;Wrangler Territory VW 95V SL;2026-12-25 15:17;Achei Pneus;mesmo produto;fora_do_site;;sim;8.0;1332.94;;1332.94;12.0;111.08;
+62;235/55R18;EfficientGrip SUV 104V XL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;1311.21;sim;8.0;1452.26;1277.99;1452.26;12.0;121.02;0.11999917370167879
+63;235/60R16;Edge SUV 2 100H SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;678.81;nao;;;;;;;
+64;235/60R16;Wrangler Fortitude HT 100H SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;771.81;sim;8.0;884.08;777.99;884.08;12.0;73.67;0.12000045244774227
+65;235/60R18;Wrangler Fortitude HT 103V SL;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;1053.6;sim;8.0;1192.03;;1192.03;12.0;99.34;
+66;195/70R15C;Cargo Marathon 2 104/102R D;2026-12-25 15:17;Achei Pneus;mesmo produto;fora_do_site;;nao;;;;;;;
+67;205/70R15C;Cargo Marathon 2 106/104R D;2026-12-25 15:17;Achei Pneus;mesmo produto;sim;819.24;nao;;;;;;;
+68;225/65R16C;G32 Cargo 112/110R D SL;2026-12-25 15:17;Achei Pneus;mesmo produto;fora_do_site;;nao;;;;;;;
+69;225/75R16C;Cargo Marathon 3 118R E CC72;2026-12-25 15:17;Achei Pneus;mesmo produto;fora_do_site;;sim;8.0;1248.86;;1248.86;12.0;104.07;
+70;225/75R16C;Goodyear Cargo Marathon 2 118/116R;2026-12-25 15:17;Achei Pneus;alternativo;sim;1131.0;sim;8.0;1248.86;;1248.86;12.0;104.07;
+71;235/65R16C;Cargo Marathon 2 121/119R E;2026-12-25 15:17;Achei Pneus;mesmo produto;fora_do_site;;sim;8.0;1192.03;1048.99;1192.03;12.0;99.34;0.11999697994177994
+1;215/75R17.5;AGS 126/124L F;2026-12-25 15:17;PneuStore;mesmo produto;fora_do_site;;nao;;;;;;;
+2;215/75R17.5;Regional RHS 126/124L F;2026-12-25 15:17;PneuStore;mesmo produto;fora_do_site;;nao;;;;;;;
+3;235/75R17.5;Regional RHS 132/130L H;2026-12-25 15:17;PneuStore;mesmo produto;fora_do_site;;nao;;;;;;;
+4;275/80R22.5;149/146L STM AGS;2026-12-25 15:17;PneuStore;mesmo produto;fora_do_site;;nao;;;;;;;
+5;275/80R22.5;Kmax S GEN-2 149/146L H DC71;2026-12-25 15:17;PneuStore;mesmo produto;fora_do_site;;nao;;;;;;;
+6;9.00-20;14L TT Papa-Légua G8;2026-12-25 15:17;PneuStore;não vende;fora_do_site;;nao_vende;;;;;;;
+7;165/70R13;Edge Touring 2 83T XL;2026-12-25 15:17;PneuStore;mesmo produto;sim;306.81;sim;;344.34;303.01;332.08;12.0;27.67;0.12002671777893936
+8;165/70R14;Assurance Maxlife 85T XL;2026-12-25 15:17;PneuStore;mesmo produto;sim;463.05;sim;;499.88;409.9;482.08;12.0;40.17;0.18000320076818443
+9;175/65R14;Goodyear Assurance Maxlife 86H XL;2026-12-25 15:17;PneuStore;mesmo produto;sim;353.31;sim;;386.25;339.9;372.49;12.0;31.04;0.1200000000000001
+10;175/65R14;Kelly Edge Touring 2 86H XL;2026-12-25 15:17;PneuStore;mesmo produto;sim;306.81;nao;;;;;;;
+11;175/65R15;Edge Sport 2 84T SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;435.15;nao;;;;;;;
+12;175/70R13;Goodyear Assurance Maxlife 82T;2026-12-25 15:17;PneuStore;mesmo produto;sim;353.31;sim;;388.78;342.12;374.93;12.0;31.24;0.12001646175214764
+13;175/70R13;Kelly Edge Touring 2 82T;2026-12-25 15:17;PneuStore;mesmo produto;sim;297.51;sim;;329.44;289.9;317.71;12.0;26.48;0.12002185526954834
+14;175/70R14;Assurance Maxlife 88T XL;2026-12-25 15:17;PneuStore;mesmo produto;sim;406.32;sim;;443.07;389.9;427.29;12.0;35.61;0.12000361116753566
+15;175/70R14;EfficientGrip Performance 88T XL;2026-12-25 15:17;PneuStore;mesmo produto;sim;492.21;sim;;533.23;469.24;514.24;12.0;42.85;0.12000450087204395
+16;175/70R14;Kelly Edge Touring 2 88T XL;2026-12-25 15:17;PneuStore;mesmo produto;sim;368.19;sim;;422.12;371.46;407.09;12.0;33.92;0.12001326636975274
+17;185/55R16;Eagle Sport 2 83V SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;618.36;sim;;666.56;586.57;642.83;12.0;53.57;0.12000420067210738
+18;185/55R16;EfficientGrip Performance 83V;2026-12-25 15:17;PneuStore;mesmo produto;sim;680.67;sim;;766.56;674.57;739.27;12.0;61.61;0.12000365268211222
+19;185/60R15;Eagle Sport 2 88H XL;2026-12-25 15:17;PneuStore;mesmo produto;sim;479.79;sim;;533.98;469.9;514.97;12.0;42.91;0.12000449455035778
+20;185/60R15;EfficientGrip Performance 88H XL;2026-12-25 15:17;PneuStore;mesmo produto;sim;529.08;sim;;579.44;509.9;558.81;12.0;46.57;0.12001242579041849
+21;185/60R15;Kelly Edge Sport 2 88H XL;2026-12-25 15:17;PneuStore;mesmo produto;sim;423.06;sim;;482.24;409.9;465.07;12.0;38.76;0.15000829462508303
+22;185/65R14;Assurance Maxlife 86H SL;2026-12-25 15:17;PneuStore;mesmo produto;fora_do_site;;sim;;522.12;459.46;503.53;12.0;41.96;0.12001072550371572
+23;185/65R14;Edge Touring 2 86H SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;427.71;sim;;454.44;399.9;438.26;12.0;36.52;0.12001584367573281
+24;185/65R15;Eagle Sport 2 88H SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;483.51;sim;;533.98;469.9;514.97;12.0;42.91;0.12000449455035778
+25;185/65R15;Eagle Touring 88H SL DS BC70;2026-12-25 15:17;PneuStore;mesmo produto;sim;0.0;sim;;590.8;519.9;569.76;12.0;47.48;0.12000677048070407
+26;185/65R15;Kelly Edge Sport 2 88H;2026-12-25 15:17;PneuStore;mesmo produto;sim;433.29;sim;;512.08;419.9;493.84;12.0;41.15;0.1800109357912827
+27;185/70R14;Assurance Maxlife 88H SL;2026-12-25 15:17;PneuStore;mesmo produto;fora_do_site;;sim;;511.01;449.68;492.81;12.0;41.07;0.12001722079802746
+28;185/70R14;Edge Touring 2 88H SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;423.99;sim;;454.44;399.9;438.26;12.0;36.52;0.12001584367573281
+29;195/55R15;Eagle Sport 2 85H SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;474.21;sim;;522.62;459.9;504.01;12.0;42.0;0.12001071524243245
+30;195/55R15;Edge Sport 2 85H SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;433.29;sim;;511.65;434.9;493.43;12.0;41.12;0.1500048861526434
+31;195/55R15;EfficientGrip Performance 85H SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;549.54;nao;;;;;;;
+32;195/55R16;Eagle Sport 2 91V XL;2026-12-25 15:17;PneuStore;mesmo produto;sim;627.66;sim;;670.48;569.9;646.61;12.0;53.88;0.15001193175038785
+33;195/55R16;Goodyear EfficientGrip Performance 91V XL;2026-12-25 15:17;PneuStore;mesmo produto;sim;557.91;sim;;611.0;537.68;589.24;12.0;49.1;0.1200000000000001
+34;195/60R15;Kelly Edge Sport 2 88V SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;483.51;sim;;544.34;479.01;524.96;12.0;43.75;0.12001690120145503
+35;195/60R16;Eagle Touring 89H FCA;2026-12-25 15:17;PneuStore;mesmo produto;sim;704.85;sim;;749.89;659.9;723.19;12.0;60.27;0.12000426729253622
+36;195/65R15;Eagle Sport 2 91V SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;502.11;sim;;555.45;488.79;535.67;12.0;44.64;0.12001080205239001
+37;195/65R15;EfficientGrip Performance 91H SL FP;2026-12-25 15:17;PneuStore;mesmo produto;sim;548.61;sim;;590.8;519.9;569.76;12.0;47.48;0.12000677048070407
+38;195/65R15;Kelly Edge Sport 2 91V;2026-12-25 15:17;PneuStore;mesmo produto;sim;463.05;sim;;536.47;439.9;517.37;12.0;43.11;0.18001006580051082
+39;205/45R18;Eagle Touring 86V SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;645.33;sim;;666.56;586.57;642.83;12.0;53.57;0.12000420067210738
+40;205/50R17;Eagle Touring 89V SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;776.46;sim;;844.34;743.01;814.28;12.0;67.86;0.12001089608451576
+41;205/55R16;Eagle Sport 2 91V SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;446.31;sim;;477.16;419.9;460.17;12.0;38.35;0.1200016765864701
+42;205/55R16;Kelly Edge Sport 2 91V;2026-12-25 15:17;PneuStore;mesmo produto;sim;427.71;sim;;460.12;404.9;443.73;12.0;36.98;0.12001217073806836
+43;205/60R15;EfficientGrip Performance 91H;2026-12-25 15:17;PneuStore;mesmo produto;sim;557.91;sim;;611.01;537.68;589.25;12.0;49.1;0.12001440238293981
+44;215/45R18;Eagle F1 Asymmetric 6 93V XL;2026-12-25 15:17;PneuStore;mesmo produto;sim;806.22;sim;;861.0;757.68;830.34;12.0;69.2;0.1200000000000001
+45;215/50R17;Eagle Sport 2 91V SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;589.53;sim;;624.89;549.9;602.64;12.0;50.22;0.12000512090127868
+46;215/50R17;EfficientGrip Performance 91V HO;2026-12-25 15:17;PneuStore;mesmo produto;fora_do_site;;sim;;693.07;609.9;668.39;12.0;55.7;0.12000230856912009
+47;225/45R17;Eagle Sport 2 94W XL;2026-12-25 15:17;PneuStore;mesmo produto;fora_do_site;;sim;;622.12;547.46;599.97;12.0;50.0;0.12000900147881433
+48;225/45R17;EfficientGrip Performance 94W XL;2026-12-25 15:17;PneuStore;mesmo produto;sim;623.01;nao;;;;;;;
+49;225/45R17;Kelly Edge Sport 2 91W;2026-12-25 15:17;PneuStore;mesmo produto;sim;492.81;sim;;544.34;479.01;524.96;12.0;43.75;0.12001690120145503
+50;225/50R17;Eagle Sport 2 94V SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;617.43;sim;;693.08;609.91;668.4;12.0;55.7;0.12000057713395285
+51;205/55R17;Wrangler Territory HT 91V SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;711.36;sim;;799.89;703.9;771.41;12.0;64.28;0.12000400055007565
+52;205/60R16;Wrangler Territory HT 92H SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;637.89;sim;;666.56;586.57;642.83;12.0;53.57;0.12000420067210738
+53;205/65R16;Goodyear EfficientGrip SUV 95H;2026-12-25 15:17;PneuStore;mesmo produto;sim;619.29;sim;;755.45;664.79;728.55;12.0;60.71;0.12000794228605483
+54;215/55R17;Goodyear EfficientGrip SUV 94V;2026-12-25 15:17;PneuStore;mesmo produto;sim;702.99;nao;;;;;;;
+55;215/55R18;Wrangler Territory VW 95V SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;860.16;sim;;933.23;821.24;900.0;12.0;75.0;0.12000257171329687
+56;215/60R17;EfficientGrip SUV 96H SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;785.76;sim;;844.34;743.01;814.28;12.0;67.86;0.12001089608451576
+57;215/65R16;Wrangler Fortitude HT 102H XL;2026-12-25 15:17;PneuStore;mesmo produto;sim;708.57;sim;;761.25;669.9;734.14;12.0;61.18;0.12
+58;225/55R18;EfficientGrip SUV 98V SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;841.56;sim;;977.67;860.34;942.86;12.0;78.57;0.12000981926416887
+59;225/55R18;Wrangler Fortitude HT 98V SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;764.37;nao;;;;;;;
+60;225/60R18;Wrangler Fortitude HT 104H XL;2026-12-25 15:17;PneuStore;mesmo produto;sim;972.69;sim;;1051.03;924.9;1013.61;12.0;84.47;0.12000608926481637
+61;235/45R19;Wrangler Territory VW 95V SL;2026-12-25 15:17;PneuStore;mesmo produto;fora_do_site;;sim;;1333.23;1173.24;1285.76;12.0;107.15;0.12000180013951078
+62;235/55R18;EfficientGrip SUV 104V XL;2026-12-25 15:17;PneuStore;mesmo produto;sim;1311.21;sim;;1422.12;1251.46;1371.49;12.0;114.29;0.12000393778302809
+63;235/60R16;Edge SUV 2 100H SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;678.81;sim;;833.23;733.24;803.56;12.0;66.96;0.12000288035716433
+64;235/60R16;Wrangler Fortitude HT 100H SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;771.81;sim;;944.34;831.01;910.72;12.0;75.89;0.1200097422538493
+65;235/60R18;Wrangler Fortitude HT 103V SL;2026-12-25 15:17;PneuStore;mesmo produto;sim;1053.6;sim;;1166.56;1026.57;1125.03;12.0;93.75;0.12000240021944863
+66;195/70R15C;Cargo Marathon 2 104/102R D;2026-12-25 15:17;PneuStore;mesmo produto;fora_do_site;;nao;;;;;;;
+67;205/70R15C;Cargo Marathon 2 106/104R D;2026-12-25 15:17;PneuStore;mesmo produto;sim;819.24;sim;;899.89;791.9;867.85;12.0;72.32;0.12000355599017654
+68;225/65R16C;G32 Cargo 112/110R D SL;2026-12-25 15:17;PneuStore;mesmo produto;fora_do_site;;sim;;1299.89;1143.9;1253.61;12.0;104.47;0.12000246174676321
+69;225/75R16C;Cargo Marathon 3 118R E CC72;2026-12-25 15:17;PneuStore;mesmo produto;fora_do_site;;nao;;;;;;;
+70;225/75R16C;Goodyear Cargo Marathon 2 118/116R;2026-12-25 15:17;PneuStore;mesmo produto;sim;1131.0;nao;;;;;;;
+71;235/65R16C;Cargo Marathon 2 121/119R E;2026-12-25 15:17;PneuStore;mesmo produto;fora_do_site;;sim;;1193.07;1049.9;1150.59;12.0;95.88;0.12000134107805904
